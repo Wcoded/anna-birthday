@@ -1,0 +1,99 @@
+222<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21150f">
+  <title>A Birthday Letter for Anna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <audio id="birthdayMusic" src="assets/audio/background-music.mp3" loop preload="none"></audio>
+  <button class="music-control" id="musicToggle" type="button" aria-label="Play background music">♫ <span>Play music</span></button>
+
+  <main>
+    <!-- Opening parchment -->
+    <section class="scene opening active" id="opening">
+      <div class="opening-copy">
+        <p class="eyebrow">27 · 12 · 2026</p>
+        <h1>A little something<br>just for you</h1>
+        <p class="hint">A letter, kept safe for a special day.</p>
+      </div>
+      <button class="parchment" id="openLetter" type="button" aria-label="Open the birthday letter">
+        <span class="paper-seal">A</span>
+        <span class="paper-title">For Anna</span>
+        <span class="paper-prompt">TAP TO OPEN</span>
+      </button>
+    </section>
+
+    <!-- Personal letter -->
+    <section class="scene letter-scene" id="letterScene" aria-hidden="true">
+      <article class="letter-paper">
+        <p class="eyebrow">A note from the heart</p>
+        <h2>My Dear Anna,</h2>
+        <p>I could have simply sent you a birthday message, but somehow, that didn't feel like enough.</p>
+        <p>Some people make ordinary moments a little more meaningful just by being part of them. Today, I wanted to pause and celebrate you—not only because it's your birthday, but because you deserve to be appreciated.</p>
+        <p>Your intelligence, your caring heart, your ambition and the support you give to the people around you are all worth celebrating. I hope you never lose the beautiful parts of yourself that make you who you are.</p>
+        <p>So, consider this little corner of the internet a reminder that you are appreciated, and that I genuinely wish good things for you.</p>
+        <p class="signature">With warm wishes,</p>
+        <p class="signature-name">Someone cheering you on</p>
+        <button class="primary-button" id="closeLetter" type="button">Close the letter & continue <span>→</span></button>
+      </article>
+    </section>
+
+    <!-- Album -->
+    <section class="scene album-scene" id="albumScene" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">A few pages from the story</p>
+        <h2>A Collection of<br><em>Little Memories</em></h2>
+        <p>Swipe or use the arrows to turn the pages.</p>
+      </div>
+      <div class="album-shell">
+        <button class="page-arrow prev" id="prevPage" type="button" aria-label="Previous page">‹</button>
+        <div class="album-page" id="albumPage" aria-live="polite">
+          <div class="page-number" id="pageNumber">01 / 04</div>
+          <div class="page-content" id="pageContent"></div>
+        </div>
+        <button class="page-arrow next" id="nextPage" type="button" aria-label="Next page">›</button>
+      </div>
+      <p class="swipe-note">On a phone, swipe across the page.</p>
+    </section>
+
+    <!-- Cinematic cake finale -->
+    <section class="scene finale-scene" id="finaleScene" aria-hidden="true">
+      <div class="gold-dust" aria-hidden="true"></div>
+      <p class="eyebrow">And now, the moment we've been saving...</p>
+      <h2 class="final-title">Happy Birthday,<br><span>Anna</span></h2>
+      <p class="final-subtitle">Today, the world celebrates you.</p>
+      <div class="cake-wrap">
+        <div class="flames" id="flames" aria-label="Lit birthday candles">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="candles"><b></b><b></b><b></b><b></b><b></b></div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="wish-prompt" id="wishPrompt">Make a wish and blow out your candles.</p>
+      <div class="candle-actions" id="candleActions">
+        <button class="primary-button" id="micButton" type="button">Use microphone</button>
+        <button class="secondary-button" id="blowButton" type="button">Blow out candles</button>
+      </div>
+      <p class="mic-status" id="micStatus" role="status"></p>
+      <div class="final-message" id="finalMessage" hidden>
+        <h3>To Aduke,</h3>
+        <p>May this new chapter bring you opportunities that excite you, people who genuinely support you, and moments that remind you how special life can be.</p>
+        <p>Keep growing. Keep dreaming. Keep becoming everything you aspire to be.</p>
+        <p>You deserve beautiful things.</p>
+        <strong>Happy Birthday, Aduke. ♡</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
